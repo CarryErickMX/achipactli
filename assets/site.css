@@ -290,3 +290,9 @@ html.has-rv .rv-img img { transition: transform 1000ms cubic-bezier(.2, .7, .2, 
    fit at the display size, so the title is also held to the box's own width */
 .hero--photo .hero__text { container-type: inline-size; }
 .hero--photo h1 { font-size: min(var(--ly-h1-xl), 18cqi); overflow-wrap: normal; hyphens: manual; }
+
+/* encabezado de esquina a esquina (pedido del cliente): logo y nombre pegados a la izquierda, el teléfono y
+   el botón a la derecha, el menú al centro de la pantalla. The bar leaves the page's column on a computer. */
+@media (min-width: 1024px) {
+  .nav > .wrap.nav__bar { width: 100%; max-width: none; padding-inline: clamp(24px, 2.5vw, 48px); box-sizing: border-box; }
+}
