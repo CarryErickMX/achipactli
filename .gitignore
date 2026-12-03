@@ -1,0 +1,30 @@
+# Only the published site goes to GitHub: the page, its photos and the parts of the kit it loads.
+# Everything else (the design kit, proposals, screenshots, tool settings) stays on this computer.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/credits.html
+!/favicon.png
+!/share.jpg
+!/assets/
+/assets/*
+!/assets/system.css
+!/assets/system.js
+!/assets/site.css
+!/assets/reveal.js
+!/assets/scroll.js
+!/assets/img/
+/assets/img/credits.json
+!/assets/layout/
+/assets/layout/*
+!/assets/layout/layout.css
+!/assets/layout/layout.js
+!/assets/motion/
+/assets/motion/*
+!/assets/motion/motion.css
+!/assets/motion/motion.js
+!/assets/ui/
+/assets/ui/*
+!/assets/ui/ui.js
+!/assets/ui/cards.css

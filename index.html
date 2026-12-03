@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es-MX" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Achipactli: transporte de agua potable a domicilio en la CDMX</title>
+<meta name="description" content="Transporte de agua potable a domicilio para casas, edificios, negocios y obras de la Ciudad de México. Pide por WhatsApp o por teléfono.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Achipactli: transporte de agua potable a domicilio en la CDMX">
+<meta property="og:description" content="Agua potable a domicilio para casas, edificios, negocios y obras de la Ciudad de México.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/logo-192.png">
+<meta name="theme-color" content="#f4f6f7">
+<!-- canonical link: add it when the client confirms the domain -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<!-- the client's own colours (start.mjs brand): the violet is Achipactli's logo, kept on purpose -->
+<style>
+:root {
+  --p-bg: #f4f6f7; --p-surface: #e8e9eb; --p-ink: #1b1424; --p-muted: #65616d;
+  --p-accent: #8a2bb0; --p-accent-ink: #f4f6f7; --p-action: #8a2bb0; --p-action-ink: #f4f6f7;
+  --p-inv-bg: #1b1424; --p-inv-surface: #272131; --p-inv-ink: #f4f6f7; --p-inv-muted: #9997a0;
+  --p-inv-accent: #f4f6f7; --p-inv-accent-ink: #1b1424; --p-inv-action: #f4f6f7; --p-inv-action-ink: #1b1424;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+</head>
+<body>
+<!-- type: service (transporte de agua potable, CDMX)
+     deal: hero photo (data-calm left, moved by the client), nav nav-centre (moved by the client) (no panel: no photographs for menu cards), close close-word (re-dealt: the last photograph moved to the steps),
+     footer footer-columns, rhythm surface-pairs, buttons arrow, mark: the client's logo; palette: the client's own
+     (start.mjs brand: violet from the logo); type newsreader
+     no kit moment: the statement's word highlight and the hero drift are CSS scroll-driven animations (site.css)
+     scroll reveals (assets/reveal.js, CSS transitions, no library): asked for by the client, against the kit's default -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir al contenido</a>
+    <a class="nav__logo" href="#top" aria-label="Achipactli, inicio"><img src="assets/img/logo-achipactli.webp" alt="" width="573" height="566"><span translate="no">Achipactli</span></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#servicio">Servicio</a></div>
+      <div class="nav__item"><a class="nav__link" href="#capacidades">Capacidades</a></div>
+      <div class="nav__item"><a class="nav__link" href="#pasos">Cómo pedir</a></div>
+      <div class="nav__item"><a class="nav__link" href="#zonas">Zonas</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Preguntas</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__call" href="tel:+525563684385"><span class="nav__call-icon"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="nav__call-text"><small>Llámanos</small>55&nbsp;6368&nbsp;4385</span></a>
+      <a class="btn btn--primary" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menú">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/photo-f15002613-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f15002613-1280.webp" srcset="assets/img/photo-f15002613-500.webp 500w, assets/img/photo-f15002613-960.webp 960w, assets/img/photo-f15002613-1280.webp 1280w" sizes="100vw" width="1280" height="941" alt="Camión cisterna blanco de agua potable estacionado en una calle de noche" style="--ly-pos: 22% 62%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="camión cisterna de agua potable"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Transporte de agua potable en CDMX</h1>
+        <p class="hero__lead">Llevamos agua potable a casas, edificios, negocios y obras de la Ciudad de México. Pídela por WhatsApp o al 55&nbsp;6368&nbsp;4385.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Pedir por WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="tel:+525563684385">Llamar ahora</a>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="servicio" aria-labelledby="servicio-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head" data-reveal>
+          <h2 id="servicio-h" data-split>Agua potable a domicilio</h2>
+          <p>El precio depende de los litros y de tu colonia. Te lo damos antes de enviar la unidad.</p>
+        </div>
+        <ul class="rows" data-reveal-stagger>
+          <li><span class="rows__name">Casas y departamentos<small>Llenamos tu cisterna o tu tinaco directo con manguera.</small></span></li>
+          <li><span class="rows__name">Edificios y condominios<small>Abasto para la cisterna de todo el edificio cuando falta el servicio.</small></span></li>
+          <li><span class="rows__name">Negocios y restaurantes<small>Agua para que tu local siga abierto aunque no llegue por la red.</small></span></li>
+          <li><span class="rows__name">Obras y construcción<small>Agua para mezcla, curado y limpieza en tu obra.</small></span></li>
+        </ul>
+        <p class="servicio__link" data-reveal><a class="link" href="tel:+525592565879">Pedir cotización a la oficina</a></p>
+      </div>
+      <figure class="develop span-6 start-7" data-reveal-img><img src="assets/img/photo-f43611650.webp" srcset="assets/img/photo-f43611650-500.webp 500w, assets/img/photo-f43611650-960.webp 960w, assets/img/photo-f43611650.webp 1280w, assets/img/photo-f43611650-2000.webp 2000w" sizes="(max-width: 1023px) 100vw, 72vw" width="1280" height="707" alt="Camión cisterna de agua avanzando por un camino arbolado en Xochimilco" loading="lazy" decoding="async" data-source="stand-in" data-subject="camión cisterna en reparto" style="object-position: 40% 55%"></figure>
+    </div>
+  </section>
+
+  <section class="section section--flow statement" id="agua" aria-label="Cómo trabajamos">
+    <div class="wrap">
+      <p class="t-label" data-reveal translate="no">Achipactli</p>
+      <div class="grid"><p class="mo-wh__text span-10">Cuando se va el agua en tu colonia no tienes que esperar al tandeo: pides tu servicio, nos dices dónde y cuántos litros, y llevamos <strong>agua potable</strong> hasta tu cisterna <span class="nowrap">o tu tinaco.</span></p></div>
+    </div>
+  </section>
+
+  <section class="section section--flow ground-surface" id="ventajas" aria-labelledby="ventajas-h">
+    <div class="wrap">
+      <div class="section-head section-head--split" data-reveal>
+        <div><p class="t-label">Por qué elegirnos</p><h2 id="ventajas-h" data-split>Agua potable, con precio claro desde el primer mensaje</h2></div>
+        <p>Así trabajamos en cada servicio, sea para una casa o para una obra.</p>
+      </div>
+      <div class="grid cards-4" data-reveal-stagger>
+        <article class="card benefit"><div class="benefit__head"><span class="benefit__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8s-6.5 7-6.5 11.5a6.5 6.5 0 0 0 13 0C18.5 9.8 12 2.8 12 2.8z"/><path d="M9.2 14.6a2.9 2.9 0 0 0 2.6 2.7"/></svg></span><h3>Solo agua potable</h3></div><p>Transportamos agua potable, lista para tu cisterna o tu tinaco.</p></article>
+        <article class="card benefit"><div class="benefit__head"><span class="benefit__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span><h3>Precio antes de salir</h3></div><p>Te decimos cuánto cuesta según tus litros y tu colonia, sin sorpresas al llegar.</p></article>
+        <article class="card benefit card--pending"><div class="benefit__head"><span class="benefit__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.8 2.2"/></svg></span><h3>Horario de servicio <span class="pending" data-pending>Por confirmar</span></h3></div><p>Días y horas en que damos servicio, por ejemplo las 24 horas, los 365 días del año.</p></article>
+        <article class="card benefit card--pending"><div class="benefit__head"><span class="benefit__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Unidades limpias <span class="pending" data-pending>Por confirmar</span></h3></div><p>Tanques de acero inoxidable y agua de pozo certificado.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flow" id="capacidades" aria-labelledby="capacidades-h">
+    <div class="wrap">
+      <div class="section-head section-head--split" data-reveal>
+        <div><p class="t-label">Capacidades</p><h2 id="capacidades-h" data-split>Elige cuánta agua necesitas</h2></div>
+        <p>¿No sabes cuántos litros te hacen falta? Dinos si es cisterna o tinaco y de qué tamaño, y te ayudamos a calcularlo.</p>
+      </div>
+      <div class="grid cards-3" data-reveal-stagger>
+        <article class="card cap cap--s"><svg class="cap__truck" viewBox="0 0 64 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="38" height="15" rx="7.5"/><path d="M41 12h9.5l7 7.5V25H41z"/><path d="M44.5 15h5.5l3.2 3.5"/><path d="M3 25h54"/><circle cx="13" cy="26" r="3.6" fill="var(--card)"/><circle cx="24" cy="26" r="3.6" fill="var(--card)"/><circle cx="50" cy="26" r="3.6" fill="var(--card)"/></svg><p class="cap__liters"><span>— litros</span> <span class="pending" data-pending>Por confirmar</span></p><h3>Casas y departamentos</h3><p>Para llenar la cisterna o el tinaco de tu casa.</p><a class="card__link" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Cotizar por WhatsApp<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+        <article class="card cap cap--m"><svg class="cap__truck" viewBox="0 0 64 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="38" height="15" rx="7.5"/><path d="M41 12h9.5l7 7.5V25H41z"/><path d="M44.5 15h5.5l3.2 3.5"/><path d="M3 25h54"/><circle cx="13" cy="26" r="3.6" fill="var(--card)"/><circle cx="24" cy="26" r="3.6" fill="var(--card)"/><circle cx="50" cy="26" r="3.6" fill="var(--card)"/></svg><p class="cap__liters"><span>— litros</span> <span class="pending" data-pending>Por confirmar</span></p><h3>Edificios, condominios y negocios</h3><p>Para la cisterna de un edificio o para que tu local siga abierto.</p><a class="card__link" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Cotizar por WhatsApp<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+        <article class="card cap cap--l"><svg class="cap__truck" viewBox="0 0 64 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="38" height="15" rx="7.5"/><path d="M41 12h9.5l7 7.5V25H41z"/><path d="M44.5 15h5.5l3.2 3.5"/><path d="M3 25h54"/><circle cx="13" cy="26" r="3.6" fill="var(--card)"/><circle cx="24" cy="26" r="3.6" fill="var(--card)"/><circle cx="50" cy="26" r="3.6" fill="var(--card)"/></svg><p class="cap__liters"><span>— litros</span> <span class="pending" data-pending>Por confirmar</span></p><h3>Obras e industria</h3><p>Para mezcla, curado, limpieza o procesos que piden mucha agua.</p><a class="card__link" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Cotizar por WhatsApp<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="pasos" aria-labelledby="pasos-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head" data-reveal>
+          <h2 id="pasos-h" data-split>Pide tu servicio en 3 pasos</h2>
+          <p>Sin registros ni formularios: una llamada o un mensaje basta.</p>
+        </div>
+        <ol class="rows steps" data-reveal-stagger>
+          <li><span class="step-icon"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/></svg></span><span class="rows__name">Escríbenos o llámanos<small>Por WhatsApp o por teléfono al <a class="tel" href="tel:+525563684385">55&nbsp;6368&nbsp;4385</a>. En la oficina, al <a class="tel" href="tel:+525592565879">55&nbsp;9256&nbsp;5879</a> o al <a class="tel" href="tel:+525592566880">55&nbsp;9256&nbsp;6880</a>.</small></span></li>
+          <li><span class="step-icon"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span><span class="rows__name">Dinos dónde y cuántos litros<small>Tu calle y colonia, y si llenamos cisterna o tinaco. Ahí mismo te damos el precio.</small></span></li>
+          <li><span class="step-icon"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><span class="rows__name">Recibe el agua en tu domicilio<small>El camión cisterna llega a tu puerta y llena tu cisterna o tu tinaco con manguera.</small></span></li>
+        </ol>
+      </div>
+      <figure class="frame frame--photo pasos__photo span-6 start-7" data-reveal-img><img class="frame__img" src="assets/img/photo-f61206111.webp" srcset="assets/img/photo-f61206111-500.webp 500w, assets/img/photo-f61206111-960.webp 960w, assets/img/photo-f61206111.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Azoteas del centro de la Ciudad de México con tinacos de agua" loading="lazy" decoding="async" data-source="stand-in" data-subject="azoteas con tinacos" style="object-position: 62% 70%"></figure>
+    </div>
+  </section>
+
+  <section class="section section--flow" id="zonas" aria-labelledby="zonas-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5 section-head" data-reveal>
+        <p class="t-label">Zonas de servicio</p>
+        <h2 id="zonas-h" data-split>Llevamos agua potable a toda la Ciudad de México</h2>
+        <p>Escríbenos tu calle y colonia y te confirmamos la entrega y el precio.</p>
+        <p><a class="btn btn--primary" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Confirmar mi zona<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></p>
+      </div>
+      <div class="span-7 start-6 zonas" data-reveal>
+        <h3 class="zonas__title"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Alcaldías de la CDMX <span class="pending" data-pending>Por confirmar</span></h3>
+        <ul class="zonas__list">
+          <li>Álvaro Obregón</li>
+          <li>Azcapotzalco</li>
+          <li>Benito Juárez</li>
+          <li>Coyoacán</li>
+          <li>Cuajimalpa</li>
+          <li>Cuauhtémoc</li>
+          <li>Gustavo A. Madero</li>
+          <li>Iztacalco</li>
+          <li>Iztapalapa</li>
+          <li>Magdalena Contreras</li>
+          <li>Miguel Hidalgo</li>
+          <li>Milpa Alta</li>
+          <li>Tláhuac</li>
+          <li>Tlalpan</li>
+          <li>Venustiano Carranza</li>
+          <li>Xochimilco</li>
+        </ul>
+        <h3 class="zonas__title"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Estado de México <span class="pending" data-pending>Por confirmar</span></h3>
+        <p class="zonas__note">Municipios del Estado de México donde también damos servicio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flow ground-surface" id="faq" aria-labelledby="preguntas-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6 section-head" data-reveal>
+        <h2 id="preguntas-h" data-split>Preguntas sobre el transporte de agua potable</h2>
+        <p>¿Tienes otra duda? Llama a la oficina y te atendemos.</p>
+        <p><a class="link" href="tel:+525592565879">Llamar al 55 9256 5879</a></p>
+        <img class="faq__emblem" src="assets/img/logo-achipactli.webp" alt="Logotipo de Achipactli, transporte de agua potable" width="573" height="566" loading="lazy" data-source="client" data-subject="logotipo">
+      </div>
+      <div class="faq span-6 start-7" data-reveal-stagger>
+        <div class="faq__item"><h3>¿En qué zonas dan servicio?</h3><p>En la Ciudad de México. Dinos tu colonia al pedir y te confirmamos la entrega. <a class="link" href="#zonas">Ver las zonas</a></p></div>
+        <div class="faq__item"><h3>¿Cuánto cuesta el transporte de agua potable?</h3><p>Depende de los litros que necesites y de tu colonia. Te damos el precio por teléfono o WhatsApp antes de enviar la unidad.</p></div>
+        <div class="faq__item"><h3>¿El agua es potable?</h3><p>Sí. Achipactli es transporte de agua potable: el camión cisterna llega con agua lista para tu cisterna o tu tinaco.</p></div>
+        <div class="faq__item"><h3>¿Qué datos necesitan para el servicio?</h3><p>Tu calle y colonia, cuántos litros necesitas y si llenamos cisterna o tinaco. Si tu calle es angosta, avísanos.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split" data-reveal>
+        <div><h2 id="close-h" data-split>Pide tu transporte de agua potable</h2><p class="t-lead">WhatsApp y celular 55&nbsp;6368&nbsp;4385. Oficina 55&nbsp;9256&nbsp;5879 y 55&nbsp;9256&nbsp;6880.</p></div>
+        <a class="btn btn--primary" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">Pedir por WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 footer__brand">
+          <a class="nav__logo footer__logo" href="#top" aria-label="Achipactli, inicio"><img src="assets/img/logo-achipactli.webp" alt="" width="573" height="566" loading="lazy"><span translate="no">Achipactli</span></a>
+          <p class="footer__lede">Transporte de agua potable en la Ciudad de México.</p>
+          <p class="footer__hours"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.8 2.2"/></svg><span>Horario de atención <span class="pending" data-pending>Por confirmar</span></span></p>
+        </div>
+        <div class="span-3 footer__col footer__sitio"><h3>Sitio</h3><ul><li><a href="#servicio">Servicio</a></li><li><a href="#ventajas">Por qué elegirnos</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#pasos">Cómo pedir</a></li><li><a href="#zonas">Zonas</a></li><li><a href="#faq">Preguntas</a></li></ul></div>
+        <div class="span-3 footer__col footer__contacto"><h3>Contacto</h3><ul><li><a href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener">WhatsApp 55&nbsp;6368&nbsp;4385</a></li><li><a href="tel:+525563684385">Celular 55&nbsp;6368&nbsp;4385</a></li><li><a href="tel:+525592565879">Oficina 55&nbsp;9256&nbsp;5879</a></li><li><a href="tel:+525592566880">Oficina 55&nbsp;9256&nbsp;6880</a></li></ul></div>
+        <div class="span-2 footer__col footer__cobertura"><h3>Cobertura</h3><ul><li><a href="#zonas">Ciudad de México</a></li><li><a href="#zonas">Estado de México</a> <span class="pending" data-pending>Por confirmar</span></li><li><a class="footer__more" href="#zonas">Ver todas las zonas</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Achipactli, transporte de agua potable</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Fotografías vía Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <a class="float__top" href="#top" aria-label="Volver arriba">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <a class="float__btn float__btn--wa" href="https://wa.me/525563684385?text=Hola,%20quiero%20solicitar%20transporte%20de%20agua%20potable" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+  <a class="float__btn float__btn--tel" href="tel:+525563684385" aria-label="Llamar al 55 6368 4385">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</div>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="assets/reveal.js" defer></script>
+<script src="assets/scroll.js" defer></script>
+</body>
+</html>
