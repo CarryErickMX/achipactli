@@ -285,3 +285,8 @@ html.has-rv .rv-img img { transition: transform 1000ms cubic-bezier(.2, .7, .2, 
 }
 @keyframes hero-drift { from { transform: scale(1.12) translate3d(0, -4%, 0); } to { transform: scale(1.12) translate3d(0, 4%, 0); } }
 @keyframes wh-on { from { opacity: .28; } to { opacity: 1; } }
+
+/* the hero title never splits a word: between 1024 and 1279 the box is narrow and "Transporte" did not
+   fit at the display size, so the title is also held to the box's own width */
+.hero--photo .hero__text { container-type: inline-size; }
+.hero--photo h1 { font-size: min(var(--ly-h1-xl), 18cqi); overflow-wrap: normal; hyphens: manual; }
